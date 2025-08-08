@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Gallery - CodeAlpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>My Image Gallery</h1>
+  <div class="gallery">
+    <p>August 8, 2025</p>
+    <div class="image-container">
+  <img src="https://picsum.photos/id/1015/300/200" alt="Gallery Image">
+  <div class="actions">
+    <button onclick="shareImage(this)">🔗</button>
+    <button onclick="deleteImage(this)">🗑️</button>
+  </div>
+</div>
+    <img src="https://picsum.photos/id/1016/300/200" alt="Gallery Image">
+    <img src="https://picsum.photos/id/1018/300/200" alt="Gallery Image">
+    <img src="https://picsum.photos/id/1019/300/200" alt="Gallery Image">
+    <img src="https://picsum.photos/id/1020/300/200" alt="Gallery Image">
+    <img src="https://picsum.photos/id/1021/300/200" alt="Gallery Image">
+    <p>August 4, 2025</p>
+    <img src="/bc2.jpg" alt="Gallery Image">
+    <img src="/food.jpg" alt="Gallery Image">
+    <img src="/pet2.jpg" alt="Gallery Image">
+    <p>July 28, 2025</p>
+    <img src="/wddd2.jpg" alt="Gallery Image">
+    <img src="/wedd6.jpg" alt="Gallery Image">
+    <p>July 18, 2025</p>
+    <img src="/fam.jpg" alt="Gallery Image">
+    <img src="/bc.jpg" alt="Gallery Image">
+    <p>July 6, 2025</p>
+    <img src="/wedd9.jpg" alt="Gallery Image">
+    <img src="/trip.jpg" alt="Gallery Image">
+    
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+    <div class="navigation">
+      <button onclick="prevImage()">⟨</button>
+      <button onclick="nextImage()">⟩</button>
+    </div>
+  </div>
+  <p>you have reached the end</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
